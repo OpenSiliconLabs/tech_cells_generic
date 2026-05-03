@@ -3,7 +3,7 @@ package:
   description: "Technology-agnostic building blocks."
 
 dependencies:
-  common_verification: { git: "https://github.com/pulp-platform/common_verification.git", version: 0.2.0 }
+  common_verification: { git: "https://github.com/OpenSiliconLabs/common_verification.git", rev: osl-dev-1 }
 
 sources:
   - target: rtl
